@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.juangabrielcordoba_khalifa.twa",
+        "sha256_cert_fingerprints": ["7A:AA:E7:66:DF:9B:03:7F:78:3F:7C:19:82:F5:4C:06:5F:2C:84:34:FD:A6:41:18:6B:21:27:CC:8F:2F:0A:65"]
+      }
+    }]
